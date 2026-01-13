@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    background: #1e90ff;
+    color: white;
+    padding: 20px;
+}
+
+section {
+    margin-top: 30px;
+}
+
+h3 {
+    color: #1e90ff;
+}
+
+ul {
+    list-style: square;
+}
+
+.card {
+    background: #eef;
+    padding: 15px;
+    margin-top: 10px;
+    border-left: 5px solid #1e90ff;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 10px;
+    background: #1e90ff;
+    color: white;
+}
